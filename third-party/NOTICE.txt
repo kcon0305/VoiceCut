@@ -1,0 +1,38 @@
+VoiceCut | Local Windows build
+Components retain their original licenses. This package is intended for local use.
+Please review upstream terms before redistribution.
+
+Models distributed without further changes to the ONNX files:
+- pyannote segmentation 3.0 (CNRS), model.onnx
+  https://huggingface.co/csukuangfj/sherpa-onnx-pyannote-segmentation-3-0
+- 3D-Speaker, ERes2Net base zh-cn 3dspeaker 16k (speaker.onnx)
+  https://github.com/modelscope/3D-Speaker
+  https://github.com/k2-fsa/sherpa-onnx/releases/tag/speaker-recongition-models
+- UVR-MDX-NET-Inst_HQ_3.onnx, Ultimate Vocal Remover
+  https://github.com/Anjok07/ultimatevocalremovergui
+  https://github.com/k2-fsa/sherpa-onnx/releases/tag/source-separation-models
+- Conv-TasNet Libri2Mix sepclean 16 kHz by Joris Cosentino et al., ONNX export by welcomyou
+  https://huggingface.co/JorisCos/ConvTasNet_Libri2Mix_sepclean_16k
+  https://huggingface.co/welcomyou/convtasnet-libri2mix-16k-onnx
+  convtasnet_16k.onnx renamed overlap.onnx. CC BY-SA 4.0
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+The application invokes the bundled FFmpeg tools as separate processes.
+FFmpeg 6.1.1 via ffmpeg-static, FFprobe 4.0.2 via ffprobe-static.
+https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1
+https://github.com/joshwnj/ffprobe-static
+https://ffmpeg.org/download.html
+See version, build configuration and notices in this folder.
+
+PySide6 / Qt 6.12.1 and Shiboken6 by The Qt Company and contributors.
+Dynamically loaded, replaceable shared libraries under _internal. LGPLv3.
+https://download.qt.io/official_releases/QtForPython/
+https://download.qt.io/official_releases/qt/
+https://code.qt.io/cgit/pyside/pyside-setup.git/
+Qt Multimedia includes its own FFmpeg playback libraries.
+https://github.com/k2-fsa/sherpa-onnx
+https://github.com/microsoft/onnxruntime
+https://github.com/dofuuz/python-soxr
+https://www.python.org/
+https://numpy.org/
+https://pyinstaller.org/
